@@ -1,0 +1,28 @@
+# Tokyo Night Moon for Warp, matching the Neovim colorscheme.
+# Palette taken from folke/tokyonight.nvim (extras/ghostty/tokyonight_moon).
+# Install: cp extras/warp/tokyonight_moon.yaml ~/.warp/themes/
+name: Tokyo Night Moon
+accent: "#82aaff"
+cursor: "#c8d3f5"
+background: "#222436"
+foreground: "#c8d3f5"
+details: darker
+terminal_colors:
+  normal:
+    black: "#1b1d2b"
+    red: "#ff757f"
+    green: "#c3e88d"
+    yellow: "#ffc777"
+    blue: "#82aaff"
+    magenta: "#c099ff"
+    cyan: "#86e1fc"
+    white: "#828bb8"
+  bright:
+    black: "#444a73"
+    red: "#ff8d94"
+    green: "#c7fb6d"
+    yellow: "#ffd8ab"
+    blue: "#9ab8ff"
+    magenta: "#caabff"
+    cyan: "#b2ebff"
+    white: "#c8d3f5"
